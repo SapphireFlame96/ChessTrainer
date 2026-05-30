@@ -1,0 +1,69 @@
+# ========================
+# Dependencies
+# ========================
+
+# ========================
+# .NET / ASP.NET Core
+# ========================
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+*.csproj.user
+*.user
+*.suo
+.vs/
+*.csproj.lscache
+
+# ========================
+# Environment and secrets
+# ========================
+.env
+.env.*
+*.db
+*.sqlite
+*.sqlite3
+
+# Keep examples and templates trackable
+!.env.example
+!.env.*.example
+
+# ========================
+# Editors / IDEs
+# ========================
+.vscode/
+.idea/
+*.swp
+*.bak
+*.tmp
+*.orig
+*.rej
+
+# ========================
+# OS files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# Logs / temp
+# ========================
+*.log
+*.temp
+
+# ========================
+# Test and coverage outputs
+# ========================
+coverage/
+*.lcov
+test-results/
+TestResults/
+
+# ========================
+# Native / miscellaneous build artifacts
+# ========================
+.cache/
+*.o
+*.a
+*.so
+*.class
